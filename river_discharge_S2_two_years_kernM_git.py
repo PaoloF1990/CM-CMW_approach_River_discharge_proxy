@@ -1872,7 +1872,7 @@ while attempt==1:
             if pix_Mcal_k1_CM==1:
                 dic['M_cal_k1_CM']=M_cal_k1_CM
             if pix_Mcal_k2_CM==1:
-                dic['M_cal_k2_CM']=M_cal_k1_CMW1
+                dic['M_cal_k2_CM']=M_cal_k2_CM
             if pix_Mcal_k1_CMW==1 and pix_W1==1:
                 dic['M_cal_k1_CMW1']=M_cal_k1_CMW1
             if pix_Mcal_k2_CMW==1 and pix_W1==1:              
